@@ -1,0 +1,35 @@
+% Useful LaTeX packages
+\usepackage[backend=biber, style=ieee, sorting=none]{biblatex}
+\usepackage{fontspec}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{enumitem}
+\usepackage{minted}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{titling}
+\usepackage{titlesec}
+\usepackage{indentfirst}
+\usepackage[labelfont=bf, textfont=normalfont, justification=raggedright, singlelinecheck=false]{caption}
+
+% Specific lab handout formatting
+\usepackage[top=0.63in, bottom=0.63in, left=0.63in, right=0.63in, letterpaper]{geometry}
+\setmainfont{Times New Roman}
+
+\pretitle{\centering\fontsize{20pt}{24pt}\selectfont\bfseries}
+\posttitle{\par}
+
+\preauthor{\centering\fontsize{16pt}{20pt}\selectfont}
+\postauthor{\par}
+
+\newcommand{\affiliation}{Washington University in St. Louis\\ESE-2300}
+
+\makeatletter
+\newcommand{\experimentdate}[1]{\def\@experimentdate{#1}}
+\newcommand{\submissiondate}[1]{\def\@submissiondate{#1}}
+\makeatother
+\predate{\centering\fontsize{12pt}{16pt}\selectfont}
+\postdate{\par}
+
+\titleformat{\section}{\fontsize{14pt}{18pt}\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\fontsize{12pt}{16pt}\bfseries}{}{0pt}{}
